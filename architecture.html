@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Architecture Playbook — Francisco Beltrán Toledo</title>
+  <link rel="stylesheet" href="portfolio/assets/style.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="logo">Francisco Beltrán Toledo</div>
+    <nav class="nav__links">
+      <a href="index.html#case-studies" data-i18n="navCases">Cases</a>
+      <a href="index.html#how" data-i18n="navProcess">Process</a>
+      <a href="index.html#contact" data-i18n="navContact">Contact</a>
+      <button class="btn btn--ghost" id="toggle-lang" aria-label="Switch language">EN</button>
+      <button class="btn btn--ghost" id="toggle-theme" aria-label="Toggle theme">🌓</button>
+    </nav>
+  </header>
+
+  <main class="arch-play">
+    <header class="arch-play__header">
+      <nav class="arch-play__breadcrumb">
+        <a href="index.html" id="arch-breadcrumb-home">Home</a>
+        <span>/</span>
+        <span id="arch-breadcrumb-current">Architecture Playbook</span>
+      </nav>
+      <h1 id="arch-title">How I design safe changes in live ERP systems.</h1>
+      <p class="arch-play__lead" id="arch-lead">Principles and delivery patterns I apply to keep data traceable, releases safe, and teams predictable.</p>
+    </header>
+
+    <section class="arch-play__grid">
+      <article class="arch-play__card">
+        <div class="arch-play__icon">📊</div>
+        <h2 id="arch-card1-title">Data layer principles</h2>
+        <ul id="arch-card1-list">
+          <li>Auditability first: created/updated/deleted traces on every record.</li>
+          <li>Soft-delete as default to preserve history and enable recovery.</li>
+          <li>Deterministic validations to keep consistency across flows.</li>
+        </ul>
+        <div class="arch-play__tags" id="arch-card1-tags">
+          <span class="arch-tag">Audit trails</span>
+          <span class="arch-tag">Soft delete</span>
+          <span class="arch-tag">Traceability</span>
+        </div>
+      </article>
+
+      <article class="arch-play__card">
+        <div class="arch-play__icon">🧭</div>
+        <h2 id="arch-card2-title">Repository pattern</h2>
+        <ul id="arch-card2-list">
+          <li>Single access point to data; no ad-hoc Model access.</li>
+          <li>Shared CRUD behaviors to stay DRY and testable.</li>
+          <li>Automatic safety filters (e.g., exclude soft-deleted) baked in.</li>
+        </ul>
+        <div class="arch-play__tags" id="arch-card2-tags">
+          <span class="arch-tag">Single entry</span>
+          <span class="arch-tag">DRY</span>
+          <span class="arch-tag">Safety</span>
+        </div>
+      </article>
+
+      <article class="arch-play__card">
+        <div class="arch-play__icon">🧩</div>
+        <h2 id="arch-card3-title">Modular philosophy</h2>
+        <ul id="arch-card3-list">
+          <li>Predictable structure so teams onboard fast.</li>
+          <li>Separation of concerns by feature and responsibility.</li>
+          <li>Composable components reused across flows.</li>
+        </ul>
+        <div class="arch-play__tags" id="arch-card3-tags">
+          <span class="arch-tag">Predictable</span>
+          <span class="arch-tag">Onboarding</span>
+          <span class="arch-tag">Maintainable</span>
+        </div>
+      </article>
+
+      <article class="arch-play__card">
+        <div class="arch-play__icon">🚦</div>
+        <h2 id="arch-card4-title">Risk management in releases</h2>
+        <ul id="arch-card4-list">
+          <li>Feature flags, canaries, and rollback plans as defaults.</li>
+          <li>QA gates with seeded test data and golden scenarios.</li>
+          <li>Pre-flight validations and clear error messaging.</li>
+        </ul>
+        <div class="arch-play__tags" id="arch-card4-tags">
+          <span class="arch-tag">QA gates</span>
+          <span class="arch-tag">Flags</span>
+          <span class="arch-tag">Rollback</span>
+        </div>
+      </article>
+    </section>
+
+    <section class="arch-play__enables">
+      <h3 id="arch-enables-title">What this enables</h3>
+      <ul id="arch-enables-list">
+        <li>Predictable delivery in live ERP contexts.</li>
+        <li>Fewer incidents through guardrails and traceability.</li>
+        <li>Faster QA and safer rollouts with repeatable patterns.</li>
+      </ul>
+      <div class="arch-play__cta">
+        <a class="btn btn--primary" id="arch-cta-cases" href="index.html#case-studies">See case studies</a>
+        <a class="btn btn--secondary" id="arch-cta-contact" href="mailto:fcobeltrant@gmail.com">Book a technical conversation</a>
+      </div>
+    </section>
+  </main>
+
+  <script src="portfolio/assets/app.js"></script>
+</body>
+</html>

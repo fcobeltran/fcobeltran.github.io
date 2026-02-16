@@ -1,0 +1,164 @@
+{
+  "navCases": "Casos",
+  "navProcess": "Proceso",
+  "navContact": "Contacto",
+  "hero": {
+    "eyebrow": "Enterprise Systems Engineer — Mantenimiento, Activos, Confiabilidad",
+    "headline": "Hago que operaciones industriales sean predecibles y confiables en ERPs en vivo.",
+    "lead": "Me enfoco en mantenimiento y gestión de activos, digitalización operativa y trazabilidad financiera—con liberaciones seguras y reducción de riesgo medible. Pricing y FX son capacidades de apoyo.",
+    "positioning": "Ayudo a logística e industria a tener sistemas confiables, auditables y financieramente consistentes.",
+    "trust": ["Sistemas en vivo", "Trabajo con QA", "Responsabilidad financiera", "Rollouts seguros", "Trazabilidad", "Reducción de riesgo"],
+    "ctaPrimary": "Agenda conversación técnica",
+    "ctaSecondary": "Conversemos de tu riesgo operativo",
+    "ctaTertiary": "Ver pensamiento de arquitectura"
+  },
+  "stats": {
+    "areasLabel": "Dónde ayudo",
+    "areasValue": "Mantenimiento · Gestión de activos · Confiabilidad operativa · Control digital de procesos · Pricing y FX (apoyo)",
+    "howLabel": "Cómo decido",
+    "howValue": "Riesgos y umbrales claros → QA → rollout controlado → trazabilidad",
+    "stackLabel": "Stack (apoyo)",
+    "stackValue": "Python/Django/DRF · React/TS · SQL · Tiempo real · S3-compatible"
+  },
+  "casesTitle": "Casos destacados",
+  "casesSubtitle": "Problema → Acción → Resultado en 30 segundos. Detalles de ingeniería y casos completos profundizan.",
+  "whereTitle": "Dónde ayudo",
+  "whereCopy": "Pensado para ERPs en vivo, cambios auditados y despliegues controlados.",
+  "how": {
+    "title": "Cómo trabajo",
+    "subtitle": "Proceso repetible orientado a confiabilidad, seguridad y entregas auditables.",
+    "steps": [
+      { "title": "1. Requerimientos", "body": "Alineo objetivos, riesgos y métricas; defino contratos y criterios de aceptación." },
+      { "title": "2. Diseño", "body": "Arquitectura, flujos, validaciones y observabilidad; decisiones documentadas." },
+      { "title": "3. Implementación", "body": "Componentes modulares, control de cambios y feature flags." },
+      { "title": "4. Testing", "body": "Pruebas unitarias/contractuales, datos dorados y simulaciones." },
+      { "title": "5. QA & Handoff", "body": "Runbooks, alertas, migraciones seguras, plan de rollback y soporte a adopción." }
+    ]
+  },
+  "ctaBlock": {
+    "title": "¿Listo para reducir riesgo operativo?",
+    "copy": "Endurezcamos mantenimiento, activos y operaciones digitales con liberaciones trazables y seguras.",
+    "mail": "Agenda conversación técnica"
+  },
+  "modal": { "openMd": "Leer caso", "details": "Detalles de ingeniería" },
+  "cases": {
+    "01": {
+      "tag": "Pricing",
+      "title": "Peso padrón consistente cotización → facturación",
+      "summary": "Protegí margen aplicando el mínimo facturable en todo el flujo.",
+      "problem": "Margen caía y había disputas cuando el peso real era bajo.",
+      "action": "Peso padrón parametrizable y trazable en la misma ruta de cálculo para cotización y factura.",
+      "outcome": "Margen protegido y menos disputas porque ambos módulos usan la misma regla."
+    },
+    "02": {
+      "tag": "FinOps",
+      "title": "Conversión multi-moneda con criterio por periodo",
+      "summary": "Alineé conversiones usando la tasa min/max según el escenario.",
+      "problem": "Montos no-CLP generaban diferencias entre cotización, operación e invoicing.",
+      "action": "Función de conversión reutilizable con política de tasa (mínima o máxima del periodo) y trazabilidad.",
+      "outcome": "Flujos financieros consistentes y menos reprocesos de conciliación."
+    },
+    "03": {
+      "tag": "Riesgo operativo",
+      "title": "Guardrails contra datos inválidos",
+      "summary": "Bloqueé entradas erróneas antes de afectar el ERP.",
+      "problem": "Entraban guías duplicadas y formatos incorrectos que provocaban reprocesos.",
+      "action": "Validaciones en la entrada con mensajes claros y logs para soporte.",
+      "outcome": "Menos reprocesos y menor riesgo operativo/financiero."
+    },
+    "04": {
+      "tag": "Comercial",
+      "title": "Maestro de tarifas de rutas",
+      "summary": "Estandaricé pricing por ruta y evité reingresos manuales.",
+      "problem": "Cotizaciones lentas y variables por reingresar km/valores en cada ocasión.",
+      "action": "Catálogo de tarifas consultado por cotización; autocompleta y muestra versión usada.",
+      "outcome": "Cotizaciones más rápidas y consistentes por ruta."
+    },
+    "05": {
+      "tag": "Mantenimiento",
+      "title": "Preventivos y OT con costos/partes",
+      "summary": "Participé en integrar mantenimiento en el ERP existente.",
+      "problem": "Preventivos manuales y costos/partes sin trazabilidad unificada.",
+      "action": "Triggers de preventivos, flujo de OT y captura de costos/partes con flags por piloto.",
+      "outcome": "Mejor planificación y trazabilidad de órdenes y costos."
+    }
+  },
+  "labels": {
+    "problem": "Problema",
+    "action": "Acción",
+    "outcome": "Resultado",
+    "details": "Detalles de ingeniería",
+    "openMd": "Leer caso"
+  },
+  "whereHelp": [
+    "Mantenimiento",
+    "Gestión de activos",
+    "Confiabilidad operativa",
+    "Control digital de procesos",
+    "Pricing y FX (apoyo)"
+  ],
+  "fullView": {
+    "back": "← Todos los casos",
+    "breadcrumb": "Casos de estudio",
+    "toc": "Tabla de contenidos"
+  },
+  "detailSections": {
+    "decisions": "Decisiones y tradeoffs",
+    "validation": "Validación y QA",
+    "rollout": "Rollout",
+    "risk": "Calidad y gestión de riesgo",
+    "collaboration": "Colaboración"
+  },
+  "architecture": {
+    "breadcrumbHome": "Inicio",
+    "breadcrumbCurrent": "Playbook de arquitectura",
+    "title": "Cómo diseño cambios seguros en ERPs en vivo.",
+    "lead": "Principios y patrones que aplico para mantener datos trazables, releases seguras y equipos predecibles.",
+    "cards": [
+      {
+        "title": "Principios de la capa de datos",
+        "bullets": [
+          "Auditoría primero: trazas de creación/actualización/borrado en cada registro.",
+          "Soft-delete por defecto para preservar historial y recuperación.",
+          "Validaciones deterministas para mantener consistencia entre flujos."
+        ],
+        "tags": ["Auditoría", "Soft delete", "Trazabilidad"]
+      },
+      {
+        "title": "Patrón de repositorios",
+        "bullets": [
+          "Un único punto de acceso a datos; nada de Model.objects directos.",
+          "Comportamientos CRUD compartidos para ser DRY y testeables.",
+          "Filtros de seguridad automáticos (ej. excluir soft-deleted) incorporados."
+        ],
+        "tags": ["Entrada única", "DRY", "Seguridad"]
+      },
+      {
+        "title": "Filosofía modular",
+        "bullets": [
+          "Estructura predecible para que los equipos se onboardeen rápido.",
+          "Separación de responsabilidades por feature y rol.",
+          "Componentes componibles reutilizados en varios flujos."
+        ],
+        "tags": ["Predecible", "Onboarding", "Mantenible"]
+      },
+      {
+        "title": "Gestión de riesgo en releases",
+        "bullets": [
+          "Feature flags, canarios y planes de rollback como estándar.",
+          "Gates de QA con datos semilla y escenarios dorados.",
+          "Validaciones pre-flight y mensajes de error claros."
+        ],
+        "tags": ["Gates QA", "Flags", "Rollback"]
+      }
+    ],
+    "enablesTitle": "Qué habilita",
+    "enables": [
+      "Entrega predecible en contextos de ERP en vivo.",
+      "Menos incidentes gracias a guardrails y trazabilidad.",
+      "QA más veloz y despliegues más seguros con patrones repetibles."
+    ],
+    "ctaCases": "Ver casos de estudio",
+    "ctaContact": "Agenda conversación técnica"
+  }
+}

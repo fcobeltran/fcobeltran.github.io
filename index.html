@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Enterprise Systems Engineer – Portfolio</title>
+  <meta name="description" content="Portfolio interactivo de Enterprise Systems Engineer – Logistics, Maintenance & Reliability" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="portfolio/assets/style.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="logo">Francisco Beltrán Toledo</div>
+    <nav class="nav__links">
+      <a href="#case-studies" data-i18n="navCases">Cases</a>
+      <a href="#how" data-i18n="navProcess">Process</a>
+      <a href="#contact" data-i18n="navContact">Contact</a>
+      <button class="btn btn--ghost" id="toggle-lang" aria-label="Switch language">EN</button>
+      <button class="btn btn--ghost" id="toggle-theme" aria-label="Toggle theme">🌓</button>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section class="hero">
+      <div class="hero__text">
+        <div class="hero-profile">
+          <img class="avatar-img avatar-img--xl" src="foto%20perfil.jpeg" alt="Profile photo of Francisco Beltrán Toledo" />
+          <div class="hero-profile__text">
+            <p class="name" id="hero-name">Francisco Beltrán Toledo</p>
+            <p class="positioning" id="hero-positioning">I help logistics and industrial ops keep systems reliable, auditable, and financially consistent.</p>
+          </div>
+        </div>
+        <p class="eyebrow" id="hero-eyebrow">Enterprise Systems Engineer — Maintenance, Assets, Reliability</p>
+        <h1 id="hero-headline">I make industrial operations predictable and reliable in live ERP environments.</h1>
+        <p class="lead" id="hero-lead">I focus on maintenance and asset management, operational digitalization, and financial traceability—with safe releases and measurable risk reduction. Pricing & FX are supporting capabilities.</p>
+        <div class="trust" id="trust-chips"></div>
+        <div class="hero__cta">
+          <a class="btn btn--primary" id="cta-primary" href="#case-studies">Book a technical conversation</a>
+          <a class="btn btn--secondary" id="cta-secondary" href="#contact">Discuss your operational risk</a>
+          <a class="btn btn--ghost" id="cta-tertiary" href="architecture.html">See architecture thinking</a>
+        </div>
+      </div>
+      <div class="hero__card">
+        <div class="stat">
+          <span class="stat__label" id="stat-areas-label">Where I help</span>
+          <span class="stat__value" id="stat-areas-value">Maintenance · Asset Management · Operational Reliability · Digital Process Control · Pricing & FX (supporting)</span>
+        </div>
+        <div class="stat">
+          <span class="stat__label" id="stat-how-label">How I decide</span>
+          <span class="stat__value" id="stat-how-value">Clear risks and thresholds → QA partnership → controlled rollout → traceability</span>
+        </div>
+        <div class="stat">
+          <span class="stat__label" id="stat-stack-label">Stack (supporting)</span>
+          <span class="stat__value" id="stat-stack-value">Python/Django/DRF · React/TS · SQL · Real-time · S3-compatible</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel" id="how">
+      <div class="panel__header">
+        <h2 id="how-title">How I work</h2>
+        <p id="how-subtitle">Repeatable process focused on reliability, safety, and auditable releases.</p>
+      </div>
+      <div class="timeline">
+        <div class="step">
+          <div class="step__title" id="how-step1-title">1. Requirements</div>
+          <p id="how-step1-body">Align objectives, risks, and metrics; define contracts and acceptance criteria.</p>
+        </div>
+        <div class="step">
+          <div class="step__title" id="how-step2-title">2. Design</div>
+          <p id="how-step2-body">Architecture, flows, validations, and observability; document decisions.</p>
+        </div>
+        <div class="step">
+          <div class="step__title" id="how-step3-title">3. Implementation</div>
+          <p id="how-step3-body">Modular components, change control, and feature flags.</p>
+        </div>
+        <div class="step">
+          <div class="step__title" id="how-step4-title">4. Testing</div>
+          <p id="how-step4-body">Unit/contract tests, golden data, and simulations.</p>
+        </div>
+        <div class="step">
+          <div class="step__title" id="how-step5-title">5. QA & Handoff</div>
+          <p id="how-step5-body">Runbooks, alerts, safe migrations, rollback plan, and adoption support.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel" id="case-studies">
+      <div class="panel__header">
+        <h2 id="cases-title">Highlighted cases</h2>
+        <p id="cases-subtitle">Problem → Action → Outcome in 30 seconds. Engineering details and full cases go deeper.</p>
+      </div>
+      <div id="case-grid" class="case-grid"></div>
+    </section>
+
+    <section class="panel" id="stack">
+      <div class="panel__header">
+        <h2 id="where-title">Where I help</h2>
+        <p id="where-copy">Built for live ERPs, audited changes, and controlled rollouts.</p>
+      </div>
+      <div class="chips" id="where-help-chips">
+        <span class="chip">Maintenance</span>
+        <span class="chip">Asset Management</span>
+        <span class="chip">Operational Reliability</span>
+        <span class="chip">Digital Process Control</span>
+        <span class="chip">Pricing & FX (supporting)</span>
+      </div>
+    </section>
+
+    <section class="cta" id="contact">
+      <div>
+        <h2 id="cta-title">Ready to reduce operational risk?</h2>
+        <p id="cta-copy">Let’s harden maintenance, assets, and digital operations with traceable, safe releases.</p>
+      </div>
+      <div class="cta__actions">
+        <a class="btn btn--primary" id="cta-mail" href="mailto:fcobeltrant@gmail.com">Book a technical conversation</a>
+      </div>
+    </section>
+  </main>
+
+  <div class="modal" id="modal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="modal__content">
+      <button class="modal__close" id="modal-close" aria-label="Cerrar">×</button>
+      <div id="modal-body"></div>
+    </div>
+  </div>
+
+  <div class="arch-modal" id="archModal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="arch-modal__overlay" data-close="arch"></div>
+    <div class="arch-modal__content" role="document">
+      <button class="arch-modal__close" id="arch-close" aria-label="Close architecture modal">×</button>
+      <header class="arch-modal__header">
+        <p class="arch-modal__eyebrow">Architecture thinking</p>
+        <h2 class="arch-modal__title">How I make live ERP systems predictable</h2>
+        <p class="arch-modal__subtitle">Engineering principles I apply to reduce operational risk, improve traceability, and keep releases safe.</p>
+      </header>
+      <div class="arch-grid">
+        <article class="arch-card">
+          <div class="arch-card__icon">🧭</div>
+          <h3>Data integrity by design</h3>
+          <ul>
+            <li>One source of truth per rule and shared calc paths.</li>
+            <li>Auditability on inputs/outputs and decision points.</li>
+            <li>Controlled migrations and backfills with QA seeds.</li>
+          </ul>
+          <div class="arch-tags">
+            <span class="arch-tag">Auditability</span>
+            <span class="arch-tag">Consistency</span>
+            <span class="arch-tag">Low-risk changes</span>
+          </div>
+        </article>
+        <article class="arch-card">
+          <div class="arch-card__icon">🛡️</div>
+          <h3>Controlled access to data</h3>
+          <ul>
+            <li>Reusable services instead of ad-hoc DB touches.</li>
+            <li>Role-aware behaviors and deterministic validation.</li>
+            <li>Interfaces shaped for QA and monitoring hooks.</li>
+          </ul>
+          <div class="arch-tags">
+            <span class="arch-tag">Maintainability</span>
+            <span class="arch-tag">DRY</span>
+            <span class="arch-tag">QA-ready</span>
+          </div>
+        </article>
+        <article class="arch-card">
+          <div class="arch-card__icon">📦</div>
+          <h3>Modular structure that scales teams</h3>
+          <ul>
+            <li>Feature-scoped modules with clear contracts.</li>
+            <li>Changelogs and ADRs to onboard quickly.</li>
+            <li>Composable components reused across flows.</li>
+          </ul>
+          <div class="arch-tags">
+            <span class="arch-tag">Modularity</span>
+            <span class="arch-tag">Onboarding</span>
+            <span class="arch-tag">Scalable delivery</span>
+          </div>
+        </article>
+        <article class="arch-card">
+          <div class="arch-card__icon">🚦</div>
+          <h3>Operational safety & guardrails</h3>
+          <ul>
+            <li>Feature flags, canaries, and rollback paths.</li>
+            <li>Pre-flight validations and deterministic errors.</li>
+            <li>Alerts plus runbooks to reduce MTTR.</li>
+          </ul>
+          <div class="arch-tags">
+            <span class="arch-tag">Risk reduction</span>
+            <span class="arch-tag">Supportability</span>
+            <span class="arch-tag">Safe releases</span>
+          </div>
+        </article>
+      </div>
+      <footer class="arch-modal__footer">
+        <p class="arch-modal__note">Built for live ERP contexts: shared rules, auditable decisions, and controlled rollouts.</p>
+        <div class="arch-modal__actions">
+          <a class="btn btn--primary" href="#case-studies">See case studies</a>
+          <a class="btn btn--ghost" href="mailto:fcobeltrant@gmail.com">Book a technical conversation</a>
+        </div>
+      </footer>
+    </div>
+  </div>
+
+  <div id="case-view" class="case-view hidden" aria-live="polite"></div>
+
+  <footer class="footer">
+    <span id="footer-name">Francisco Beltrán Toledo — Enterprise Systems Engineer</span>
+    <div class="footer__links">
+      <a id="footer-email" href="mailto:fcobeltrant@gmail.com">Email</a>
+    </div>
+  </footer>
+
+  <script src="portfolio/assets/app.js"></script>
+</body>
+</html>

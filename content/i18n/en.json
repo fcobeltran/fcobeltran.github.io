@@ -1,0 +1,164 @@
+{
+  "navCases": "Cases",
+  "navProcess": "Process",
+  "navContact": "Contact",
+  "hero": {
+    "eyebrow": "Enterprise Systems Engineer — Maintenance, Assets, Reliability",
+    "headline": "I make industrial operations predictable and reliable in live ERP environments.",
+    "lead": "I focus on maintenance and asset management, operational digitalization, and financial traceability—with safe releases and measurable risk reduction. Pricing & FX are supporting capabilities.",
+    "positioning": "I help logistics and industrial ops keep systems reliable, auditable, and financially consistent.",
+    "trust": ["Live systems", "QA partnership", "Financial accountability", "Safe rollouts", "Traceability", "Risk reduction"],
+    "ctaPrimary": "Book a technical conversation",
+    "ctaSecondary": "Discuss your operational risk",
+    "ctaTertiary": "See architecture thinking"
+  },
+  "stats": {
+    "areasLabel": "Where I help",
+    "areasValue": "Maintenance · Asset Management · Operational Reliability · Digital Process Control · Pricing & FX (supporting)",
+    "howLabel": "How I decide",
+    "howValue": "Clear risks and thresholds → QA partnership → controlled rollout → traceability",
+    "stackLabel": "Stack (supporting)",
+    "stackValue": "Python/Django/DRF · React/TS · SQL · Real-time · S3-compatible"
+  },
+  "casesTitle": "Highlighted cases",
+  "casesSubtitle": "Problem → Action → Outcome in 30 seconds. Engineering details and full cases go deeper.",
+  "whereTitle": "Where I help",
+  "whereCopy": "Built for live ERPs, audited changes, and controlled rollouts.",
+  "how": {
+    "title": "How I work",
+    "subtitle": "Repeatable process focused on reliability, safety, and auditable releases.",
+    "steps": [
+      { "title": "1. Requirements", "body": "Align objectives, risks, and metrics; define contracts and acceptance criteria." },
+      { "title": "2. Design", "body": "Architecture, flows, validations, and observability; document decisions." },
+      { "title": "3. Implementation", "body": "Modular components, change control, and feature flags." },
+      { "title": "4. Testing", "body": "Unit/contract tests, golden data, and simulations." },
+      { "title": "5. QA & Handoff", "body": "Runbooks, alerts, safe migrations, rollback plan, and adoption support." }
+    ]
+  },
+  "ctaBlock": {
+    "title": "Ready to reduce operational risk?",
+    "copy": "Let’s harden maintenance, assets, and digital operations with traceable, safe releases.",
+    "mail": "Book a technical conversation"
+  },
+  "modal": { "openMd": "Read case", "details": "Engineering details" },
+  "cases": {
+    "01": {
+      "tag": "Pricing",
+      "title": "Standard weight applied from quote to invoice",
+      "summary": "Protected margin by applying the minimum billable weight across the flow.",
+      "problem": "Margin dropped and disputes appeared when actual weight was low.",
+      "action": "Parametric, traceable standard weight in the shared calc path for quotes and invoices.",
+      "outcome": "Margin protected and fewer disputes because both modules use the same rule."
+    },
+    "02": {
+      "tag": "FinOps",
+      "title": "Multi-currency conversion with period policy",
+      "summary": "Aligned conversions by using min/max rate per scenario.",
+      "problem": "Non-CLP amounts created differences across quote, ops, and invoicing.",
+      "action": "Reusable conversion with per-period rate policy (min or max) and full traceability.",
+      "outcome": "Consistent financial flows and fewer reconciliation reworks."
+    },
+    "03": {
+      "tag": "Operational risk",
+      "title": "Guardrails against invalid data",
+      "summary": "Blocked bad inputs before they could affect the ERP.",
+      "problem": "Duplicate guides and bad formats caused reprocessing and risk.",
+      "action": "Entry validations with clear user messages and support logs.",
+      "outcome": "Fewer reworks and lower operational/financial risk."
+    },
+    "04": {
+      "tag": "Commercial",
+      "title": "Route tariff master",
+      "summary": "Standardized route pricing and removed manual re-entry.",
+      "problem": "Quotes were slow/variable due to re-entering km/values.",
+      "action": "Tariff catalog consulted by quotes; auto-fills and shows the version used.",
+      "outcome": "Faster, more consistent route quotes."
+    },
+    "05": {
+      "tag": "Maintenance",
+      "title": "Preventive and work orders with costs/parts",
+      "summary": "Helped integrate maintenance into the existing ERP.",
+      "problem": "Preventives were manual and costs/parts lacked unified traceability.",
+      "action": "Preventive triggers, work-order flow, and cost/parts capture with pilot flags.",
+      "outcome": "Better planning and traceability of orders and costs."
+    }
+  },
+  "labels": {
+    "problem": "Problem",
+    "action": "Action",
+    "outcome": "Outcome",
+    "details": "Engineering details",
+    "openMd": "Read case"
+  },
+  "whereHelp": [
+    "Maintenance",
+    "Asset Management",
+    "Operational Reliability",
+    "Digital Process Control",
+    "Pricing & FX (supporting)"
+  ],
+  "fullView": {
+    "back": "← All cases",
+    "breadcrumb": "Case studies",
+    "toc": "Table of contents"
+  },
+  "detailSections": {
+    "decisions": "Decisions & tradeoffs",
+    "validation": "Validation & QA",
+    "rollout": "Rollout",
+    "risk": "Quality & risk management",
+    "collaboration": "Collaboration"
+  },
+  "architecture": {
+    "breadcrumbHome": "Home",
+    "breadcrumbCurrent": "Architecture playbook",
+    "title": "How I design safe changes in live ERP systems.",
+    "lead": "Principles and delivery patterns I apply to keep data traceable, releases safe, and teams predictable.",
+    "cards": [
+      {
+        "title": "Data layer principles",
+        "bullets": [
+          "Auditability first: created/updated/deleted traces on every record.",
+          "Soft-delete as default to preserve history and enable recovery.",
+          "Deterministic validations to keep consistency across flows."
+        ],
+        "tags": ["Audit trails", "Soft delete", "Traceability"]
+      },
+      {
+        "title": "Repository pattern",
+        "bullets": [
+          "Single access point to data; no ad-hoc Model access.",
+          "Shared CRUD behaviors to stay DRY and testable.",
+          "Automatic safety filters (e.g., exclude soft-deleted) baked in."
+        ],
+        "tags": ["Single entry", "DRY", "Safety"]
+      },
+      {
+        "title": "Modular philosophy",
+        "bullets": [
+          "Predictable structure so teams onboard fast.",
+          "Separation of concerns by feature and responsibility.",
+          "Composable components reused across flows."
+        ],
+        "tags": ["Predictable", "Onboarding", "Maintainable"]
+      },
+      {
+        "title": "Risk management in releases",
+        "bullets": [
+          "Feature flags, canaries, and rollback plans as defaults.",
+          "QA gates with seeded test data and golden scenarios.",
+          "Pre-flight validations and clear error messaging."
+        ],
+        "tags": ["QA gates", "Flags", "Rollback"]
+      }
+    ],
+    "enablesTitle": "What this enables",
+    "enables": [
+      "Predictable delivery in live ERP contexts.",
+      "Fewer incidents through guardrails and traceability.",
+      "Faster QA and safer rollouts with repeatable patterns."
+    ],
+    "ctaCases": "See case studies",
+    "ctaContact": "Book a technical conversation"
+  }
+}
